@@ -1,0 +1,116 @@
+<!-- Play on Poki -->
+<!-- NOTE:
+	this HTML will not be used on Poki.com, the HTML will be auto generated from the index.json.
+	If you wish to add custom HTML you can add this in the "extra_html" part of the JSON.
+-->
+<!DOCTYPE html>
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+
+	<title>Gato em Perigo - Play on Poki</title>
+
+	<script>
+	var buildUrl = 'Build';
+	window.config = {
+		loader: 'unity-2020',
+		debug: false,
+		maxRatio: 16 / 9,
+		minRatio: 9 / 16,
+
+		title: 'Gato em Perigo',
+
+		thumbnail: 'https://img.poki-cdn.com/cdn-cgi/image/quality=80,width=100,height=100,fit=cover,g=0.5x0.5,f=auto/a398cd4e645b76810031bd97f8697414.png',
+		numScreenshots: 3,
+
+		metadata:{
+			"poki_template_version": 1,
+			"extra_html": {
+				"head": [
+					"<!-- will be copied to the resulting head //-->"
+				],
+				"body": [
+					"<!-- will be copied to the resulting body //-->",
+					"<!-- will also be copied to the resulting body //-->"
+				]
+			},
+			"background_color": "#231F20",
+			"background_filename": "",
+			"code_filename": "1c4015fbf3a395cdb3f0198239e5642d.wasm",
+			"company_name": "Jotapê Games",
+			"data_filename": "7652d596c59963faff3b6ed6fd220e53.data",
+			"decompression_fallback": "",
+			"development_player": "false",
+			"framework_filename": "930d88bba2cb19fa154f22dacc1bfdd9.framework.js",
+			"height": "1280",
+			"loader_filename": "a5febbf2b861ae957916ea3a67343564.loader.js",
+			"memory_filename": "",
+			"product_name": "Gato em Perigo",
+			"product_version": "1.8.6",
+			"splash_screen_style": "Dark",
+			"symbols_filename": "",
+			"unity_version": "6000.4.4f1",
+			"use_data_caching": "true",
+			"use_threads": "false",
+			"use_wasm": "true",
+			"use_webgl_1_0": "false",
+			"use_webgl_2_0": "true",
+			"width": "720"
+		}
+	};
+	</script>
+	<!-- poki include head -->
+	<!-- Este bloco tambem esta no index.json (extra_html.head): no Poki.com o HTML e gerado a partir do index.json. -->
+	<style>
+		/* Gato em Perigo e um jogo retrato (9:16). Em qualquer formato de tela (PC 16:9, tablet, quadrado,
+		   celular comprido) o jogo fica centralizado em 9:16 e o espaco que sobra recebe um fundo do proprio jogo. */
+		html { background: #101a3a !important; }
+		body { background: transparent !important; }
+		body::before {
+			content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+			background: linear-gradient(180deg, #3fc9e6 0%, #6fd3e0 28%, #2b2f66 62%, #161836 100%);
+		}
+		@media (min-aspect-ratio: 563/1000) {
+			body::before {
+				inset: -50px;
+				background: #1a2150 url("screenshots/1.jpg") center / cover no-repeat;
+				filter: blur(30px) brightness(.48) saturate(1.3);
+			}
+			body::after {
+				content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+				background: linear-gradient(180deg, rgba(10,16,40,.15), rgba(10,16,40,.5));
+			}
+		}
+		#loader { position: relative; z-index: 5; }
+		#game-container {
+			z-index: 1;
+			width: min(100vw, 56.25vh) !important;
+			height: min(100vh, 177.7778vw) !important;
+			width: min(100vw, 56.25dvh) !important;
+			height: min(100dvh, 177.7778vw) !important;
+			margin-left: 0 !important;
+			margin-top: 0 !important;
+			transform: translate(-50%, -50%);
+		}
+		#girar { display: none; }
+		@media (hover: none) and (pointer: coarse) and (orientation: landscape) and (max-height: 600px) {
+			#girar {
+				display: flex; position: fixed; inset: 0; z-index: 2147483000;
+				align-items: center; justify-content: center; text-align: center;
+				background: rgba(12, 20, 48, .95); color: #fff;
+				font: 700 clamp(18px, 4.6vmin, 28px)/1.4 Arial, Helvetica, sans-serif;
+				padding: 24px; pointer-events: none;
+			}
+		}
+	</style>
+	<!-- poki include end -->
+</head>
+<body>
+	<script src="https://game-cdn.poki.com/loaders/v3/master-loader.js"></script>
+	<div style="position:absolute;top:0px;left:0px;z-index:9999;margin:10px">
+		This HTML will not be used on Poki.com. A new HTML will be auto generated from the JSON.
+	</div>
+	<div id="girar"><span>Gire o celular para a vertical para jogar</span></div>
+</body>
+</html>

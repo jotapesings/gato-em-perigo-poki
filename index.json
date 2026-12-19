@@ -1,0 +1,34 @@
+{
+	"poki_template_version": 1,
+	"extra_html": {
+	  "head": [
+		"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover\">",
+		"<style>html{background:#101a3a!important}body{background:transparent!important}body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,#3fc9e6 0%,#6fd3e0 28%,#2b2f66 62%,#161836 100%)}@media (min-aspect-ratio:563/1000){body::before{inset:-50px;background:#1a2150 url('screenshots/1.jpg') center/cover no-repeat;filter:blur(30px) brightness(.48) saturate(1.3)}body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(10,16,40,.15),rgba(10,16,40,.5))}}#loader{position:relative;z-index:5}#game-container{z-index:1;width:min(100vw,56.25vh)!important;height:min(100vh,177.7778vw)!important;width:min(100vw,56.25dvh)!important;height:min(100dvh,177.7778vw)!important;margin-left:0!important;margin-top:0!important;transform:translate(-50%,-50%)}#girar{display:none}@media (hover:none) and (pointer:coarse) and (orientation:landscape) and (max-height:600px){#girar{display:flex;position:fixed;inset:0;z-index:2147483000;align-items:center;justify-content:center;text-align:center;background:rgba(12,20,48,.95);color:#fff;font:700 clamp(18px,4.6vmin,28px)/1.4 Arial,Helvetica,sans-serif;padding:24px;pointer-events:none}}</style>"
+	  ],
+	  "body": [
+		"<div id=\"girar\"><span>Gire o celular para a vertical para jogar</span></div>"
+	  ]
+	},
+	"background_color": "#231F20",
+	"background_filename": "",
+	"code_filename": "1c4015fbf3a395cdb3f0198239e5642d.wasm",
+	"company_name": "Jotapê Games",
+	"data_filename": "7652d596c59963faff3b6ed6fd220e53.data",
+	"decompression_fallback": "",
+	"development_player": "false",
+	"framework_filename": "930d88bba2cb19fa154f22dacc1bfdd9.framework.js",
+	"height": "1280",
+	"loader_filename": "a5febbf2b861ae957916ea3a67343564.loader.js",
+	"memory_filename": "",
+	"product_name": "Gato em Perigo",
+	"product_version": "1.8.6",
+	"splash_screen_style": "Dark",
+	"symbols_filename": "",
+	"unity_version": "6000.4.4f1",
+	"use_data_caching": "true",
+	"use_threads": "false",
+	"use_wasm": "true",
+	"use_webgl_1_0": "false",
+	"use_webgl_2_0": "true",
+	"width": "720"
+  }
